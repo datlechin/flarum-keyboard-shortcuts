@@ -1,6 +1,6 @@
 # Keyboard Shortcuts
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-keyboard-shortcuts.svg)](https://packagist.org/packages/datlechin/flarum-keyboard-shortcuts) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-keyboard-shortcuts.svg)](https://packagist.org/packages/datlechin/flarum-keyboard-shortcuts)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-keyboard-shortcuts.svg)](https://packagist.org/packages/datlechin/flarum-keyboard-shortcuts) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-keyboard-shortcuts.svg)](https://packagist.org/packages/datlechin/flarum-keyboard-shortcuts) [![Sponsor](https://img.shields.io/github/sponsors/datlechin?logo=githubsponsors&label=Sponsor)](https://github.com/sponsors/datlechin)
 
 A [Flarum](http://flarum.org) extension. Navigate your forum without touching the mouse.
 
@@ -141,6 +141,10 @@ sheet when it does not apply.
 
 Namespace your ids (`acme-tags.jumpToTag`), since they are the storage keys for
 personal bindings.
+
+## Sponsors
+
+If this extension is useful to you, you can sponsor the work via [GitHub Sponsors](https://github.com/sponsors/datlechin) or [Buy Me a Coffee](https://buymeacoffee.com/ngoquocdat).
 
 ## Links
 
